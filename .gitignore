@@ -1,7 +1,5 @@
 /.idea/
-composer.lock
 /vendor/
 /.phpunit.result.cache
 /.phpunit.cache
 /node_modules/
-/package-lock.json
